@@ -1,0 +1,28 @@
+{
+  "agent_name": "Voice Receptionist Agent",
+  "agent_id": "699b0b6d48ce0d7aab69998a",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "has_module_outputs": false,
+  "has_knowledge_base": true,
+  "rag_id": "699b0b5b3dc9e9e528285c79",
+  "rag_name": "businessknowledgebase8i01",
+  "voice_config": {
+    "provider": "openai",
+    "model": "gpt-4o-mini-realtime",
+    "voice": "alloy",
+    "input_mode": "speech",
+    "output_mode": "speech",
+    "language": "en",
+    "initiator": "human"
+  },
+  "response_schema": {
+    "greeting": "string",
+    "answer": "string",
+    "lead_captured": "boolean",
+    "caller_name": "string",
+    "caller_phone": "string",
+    "call_reason": "string",
+    "summary": "string"
+  }
+}

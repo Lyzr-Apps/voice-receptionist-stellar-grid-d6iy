@@ -1,0 +1,15 @@
+{
+  "agents": {
+    "voice_receptionist_agent": {
+      "agent_id": "699b0b6d48ce0d7aab69998a",
+      "name": "Voice Receptionist Agent",
+      "type": "voice",
+      "has_knowledge_base": true,
+      "rag_id": "699b0b5b3dc9e9e528285c79",
+      "rag_name": "businessknowledgebase8i01",
+      "voice_config": true,
+      "model": "gpt-4.1",
+      "provider": "openai"
+    }
+  }
+}
